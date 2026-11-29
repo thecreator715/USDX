@@ -1,5 +1,3 @@
-2026-11-29T15:33:06.393Z bonsai/USDX pool holds only $0.3323: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
-2026-11-29T15:33:06.639Z DEX quotes skipped: receiver has 21.40 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
 2026-11-29T15:34:04.891Z BONSAI $0.0000007518 (thin AMM pool (1.19 XRP) (median of 11)) · XRP $0.9440
 2026-11-29T15:34:04.891Z note: the BONSAI price comes from a thin AMM pool (1.19 XRP) (median of 11); minting at the live market price anyway.
 2026-11-29T15:35:06.145Z BONSAI $0.0000007523 (thin AMM pool (1.19 XRP) (median of 11)) · XRP $0.9447
@@ -891,10 +889,12 @@
 2026-11-29T21:32:06.526Z note: the BONSAI price comes from a thin AMM pool (1.19 XRP) (median of 4); minting at the live market price anyway.
 2026-11-29T21:32:22.400Z no bonsai/USDX pool yet
 2026-11-29T21:32:37.239Z no xrp/USDX pool yet
---- run 46312124536 2026-11-29T21:34:15Z ---
+--- run 46312124536 2026-11-29T21:34:46Z ---
 2026-11-29T21:33:13.675Z LIVE mode: transactions will be submitted
 2026-11-29T21:33:13.677Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai + xrp · DEX quotes in bonsai
 2026-11-29T21:33:14.620Z BONSAI $0.0000007408 (thin AMM pool (1.19 XRP)) · XRP $0.9302
 2026-11-29T21:33:14.620Z note: the BONSAI price comes from a thin AMM pool (1.19 XRP); minting at the live market price anyway.
 2026-11-29T21:33:18.459Z bonsai/USDX pool holds only $0.3307: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
 2026-11-29T21:33:18.574Z DEX quotes skipped: receiver has 21.40 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
+2026-11-29T21:34:16.119Z BONSAI $0.0000007411 (thin AMM pool (1.19 XRP) (median of 8)) · XRP $0.9305
+2026-11-29T21:34:16.119Z note: the BONSAI price comes from a thin AMM pool (1.19 XRP) (median of 8); minting at the live market price anyway.
