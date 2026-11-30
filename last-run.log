@@ -1,5 +1,3 @@
-2026-11-29T20:10:16.216Z note: the BONSAI price comes from a thin AMM pool (1.19 XRP) (median of 3); minting at the live market price anyway.
---- run 46303134510 2026-11-29T20:31:37Z ---
 2026-11-29T20:11:16.424Z LIVE mode: transactions will be submitted
 2026-11-29T20:11:16.425Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai + xrp · DEX quotes in bonsai
 2026-11-29T20:11:17.162Z BONSAI $0.0000007542 (thin AMM pool (1.19 XRP)) · XRP $0.9471
@@ -880,7 +878,7 @@
 2026-11-30T01:58:59.969Z note: the BONSAI price comes from a thin AMM pool (1.20 XRP) (median of 11); minting at the live market price anyway.
 2026-11-30T02:00:00.385Z BONSAI $0.0000007560 (thin AMM pool (1.20 XRP) (median of 11)) · XRP $0.9344
 2026-11-30T02:00:00.385Z note: the BONSAI price comes from a thin AMM pool (1.20 XRP) (median of 11); minting at the live market price anyway.
---- run 46336240017 2026-11-30T02:07:00Z ---
+--- run 46336240017 2026-11-30T02:07:31Z ---
 2026-11-30T02:00:46.588Z LIVE mode: transactions will be submitted
 2026-11-30T02:00:46.590Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai + xrp · DEX quotes in bonsai
 2026-11-30T02:00:47.396Z BONSAI $0.0000007557 (thin AMM pool (1.20 XRP)) · XRP $0.9341
@@ -898,3 +896,5 @@
 2026-11-30T02:06:07.993Z BONSAI $0.0000007551 (thin AMM pool (1.20 XRP) (median of 11)) · XRP $0.9334
 2026-11-30T02:06:07.993Z note: the BONSAI price comes from a thin AMM pool (1.20 XRP) (median of 11); minting at the live market price anyway.
 2026-11-30T02:06:10.376Z bonsai/USDX pool holds only $0.3327: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
+2026-11-30T02:07:08.292Z BONSAI $0.0000007552 (thin AMM pool (1.20 XRP) (median of 11)) · XRP $0.9334
+2026-11-30T02:07:08.292Z note: the BONSAI price comes from a thin AMM pool (1.20 XRP) (median of 11); minting at the live market price anyway.
