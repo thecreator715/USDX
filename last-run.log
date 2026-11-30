@@ -1,6 +1,3 @@
-2026-11-30T19:12:13.113Z note: the BONSAI price comes from a thin AMM pool (1.20 XRP); minting at the live market price anyway.
-2026-11-30T19:12:16.933Z bonsai/USDX pool holds only $0.3316: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
-2026-11-30T19:12:17.099Z DEX quotes skipped: receiver has 21.40 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
 2026-11-30T19:13:15.006Z BONSAI $0.0000007479 (thin AMM pool (1.20 XRP) (median of 8)) · XRP $0.9250
 2026-11-30T19:13:15.007Z note: the BONSAI price comes from a thin AMM pool (1.20 XRP) (median of 8); minting at the live market price anyway.
 2026-11-30T19:14:16.300Z BONSAI $0.0000007480 (thin AMM pool (1.20 XRP) (median of 11)) · XRP $0.9251
@@ -819,7 +816,7 @@
 2026-11-30T23:17:39.827Z replacing stale sell quote at 1.11248e+6
 2026-11-30T23:17:47.464Z posting sell quote 6.21 USDX @ 1.11290e+6
 2026-11-30T23:17:57.606Z buy quote skipped: not enough of the other asset
---- run 46532241024 2026-11-30T23:33:59Z ---
+--- run 46532241024 2026-11-30T23:34:30Z ---
 2026-11-30T23:18:53.545Z LIVE mode: transactions will be submitted
 2026-11-30T23:18:53.546Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai + xrp · DEX quotes in bonsai
 2026-11-30T23:18:54.162Z BONSAI $0.0000009020 (thin AMM pool (1.31 XRP)) · XRP $0.9446
@@ -898,3 +895,6 @@
 2026-11-30T23:33:53.120Z BONSAI $0.0000008981 (thin AMM pool (1.31 XRP) (median of 9)) · XRP $0.9405
 2026-11-30T23:33:53.120Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 9); minting at the live market price anyway.
 2026-11-30T23:33:57.265Z replacing stale sell quote at 1.11591e+6
+2026-11-30T23:34:02.513Z posting sell quote 6.21 USDX @ 1.11680e+6
+2026-11-30T23:34:10.691Z buy quote skipped: not enough of the other asset
+2026-11-30T23:34:18.969Z bonsai/USDX pool holds only $0.3577: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
