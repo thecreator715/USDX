@@ -1,5 +1,3 @@
-2026-11-30T12:50:36.741Z DEX quotes skipped: receiver has 21.40 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
-2026-11-30T12:51:34.197Z BONSAI $0.0000007610 (thin AMM pool (1.20 XRP) (median of 11)) · XRP $0.9411
 2026-11-30T12:51:34.197Z note: the BONSAI price comes from a thin AMM pool (1.20 XRP) (median of 11); minting at the live market price anyway.
 2026-11-30T12:52:34.280Z BONSAI $0.0000007618 (thin AMM pool (1.20 XRP) (median of 11)) · XRP $0.9422
 2026-11-30T12:52:34.280Z note: the BONSAI price comes from a thin AMM pool (1.20 XRP) (median of 11); minting at the live market price anyway.
@@ -880,7 +878,7 @@
 2026-11-30T19:09:54.608Z note: the BONSAI price comes from a thin AMM pool (1.20 XRP) (median of 11); minting at the live market price anyway.
 2026-11-30T19:10:54.944Z BONSAI $0.0000007471 (thin AMM pool (1.20 XRP) (median of 11)) · XRP $0.9239
 2026-11-30T19:10:54.944Z note: the BONSAI price comes from a thin AMM pool (1.20 XRP) (median of 11); minting at the live market price anyway.
---- run 46488887942 2026-11-30T19:18:28Z ---
+--- run 46488887942 2026-11-30T19:19:00Z ---
 2026-11-30T19:12:12.140Z LIVE mode: transactions will be submitted
 2026-11-30T19:12:12.142Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai + xrp · DEX quotes in bonsai
 2026-11-30T19:12:13.112Z BONSAI $0.0000007474 (thin AMM pool (1.20 XRP)) · XRP $0.9243
@@ -898,3 +896,5 @@
 2026-11-30T19:17:22.883Z BONSAI $0.0000007481 (thin AMM pool (1.20 XRP) (median of 11)) · XRP $0.9251
 2026-11-30T19:17:22.883Z note: the BONSAI price comes from a thin AMM pool (1.20 XRP) (median of 11); minting at the live market price anyway.
 2026-11-30T19:17:24.931Z bonsai/USDX pool holds only $0.3317: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
+2026-11-30T19:18:31.142Z BONSAI $0.0000007468 (thin AMM pool (1.20 XRP) (median of 11)) · XRP $0.9235
+2026-11-30T19:18:31.142Z note: the BONSAI price comes from a thin AMM pool (1.20 XRP) (median of 11); minting at the live market price anyway.
