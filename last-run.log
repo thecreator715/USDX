@@ -1,8 +1,3 @@
-2026-11-30T22:18:46.285Z posting sell quote 6.21 USDX @ 1.41767e+6
-2026-11-30T22:18:54.058Z buy quote skipped: not enough of the other asset
-2026-11-30T22:19:42.801Z BONSAI $0.0000007073 (thin AMM pool (1.16 XRP) (median of 9)) · XRP $0.9421
-2026-11-30T22:19:42.801Z note: the BONSAI price comes from a thin AMM pool (1.16 XRP) (median of 9); minting at the live market price anyway.
-2026-11-30T22:19:46.274Z replacing stale sell quote at 1.41767e+6
 2026-11-30T22:19:52.098Z posting sell quote 6.21 USDX @ 1.41812e+6
 2026-11-30T22:19:56.769Z buy quote skipped: not enough of the other asset
 2026-11-30T22:20:45.585Z BONSAI $0.0000007073 (thin AMM pool (1.16 XRP) (median of 10)) · XRP $0.9422
@@ -884,7 +879,7 @@
 2026-12-01T01:21:03.546Z replacing stale sell quote at 1.12127e+6
 2026-12-01T01:21:07.450Z posting sell quote 6.21 USDX @ 1.12169e+6
 2026-12-01T01:21:11.358Z buy quote skipped: not enough of the other asset
---- run 46549994539 2026-12-01T01:24:14Z ---
+--- run 46549994539 2026-12-01T01:24:46Z ---
 2026-12-01T01:22:10.733Z LIVE mode: transactions will be submitted
 2026-12-01T01:22:10.735Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai + xrp · DEX quotes in bonsai
 2026-12-01T01:22:11.499Z BONSAI $0.0000008944 (thin AMM pool (1.31 XRP)) · XRP $0.9366
@@ -898,3 +893,8 @@
 2026-12-01T01:23:21.956Z replacing stale sell quote at 1.12139e+6
 2026-12-01T01:23:27.376Z posting sell quote 6.21 USDX @ 1.12211e+6
 2026-12-01T01:23:35.752Z buy quote skipped: not enough of the other asset
+2026-12-01T01:24:25.376Z BONSAI $0.0000008937 (thin AMM pool (1.31 XRP) (median of 9)) · XRP $0.9358
+2026-12-01T01:24:25.376Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 9); minting at the live market price anyway.
+2026-12-01T01:24:27.559Z replacing stale sell quote at 1.12211e+6
+2026-12-01T01:24:39.654Z posting sell quote 6.21 USDX @ 1.12235e+6
+2026-12-01T01:24:45.906Z buy quote skipped: not enough of the other asset
