@@ -1,8 +1,3 @@
-2026-12-01T00:54:02.926Z buy quote skipped: not enough of the other asset
-2026-12-01T00:54:53.275Z BONSAI $0.0000008963 (thin AMM pool (1.31 XRP) (median of 9)) · XRP $0.9386
-2026-12-01T00:54:53.275Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 9); minting at the live market price anyway.
-2026-12-01T00:55:00.096Z replacing stale sell quote at 1.12026e+6
-2026-12-01T00:55:08.013Z posting sell quote 6.21 USDX @ 1.11906e+6
 2026-12-01T00:55:14.633Z buy quote skipped: not enough of the other asset
 2026-12-01T00:55:56.242Z BONSAI $0.0000008953 (thin AMM pool (1.31 XRP) (median of 9)) · XRP $0.9376
 2026-12-01T00:55:56.242Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 9); minting at the live market price anyway.
@@ -848,7 +843,7 @@
 2026-12-01T03:44:38.411Z replacing stale sell quote at 1.10042e+6
 2026-12-01T03:44:44.932Z posting sell quote 6.21 USDX @ 1.09916e+6
 2026-12-01T03:44:52.536Z buy quote skipped: not enough of the other asset
---- run 46568415617 2026-12-01T03:55:29Z ---
+--- run 46568415617 2026-12-01T03:56:00Z ---
 2026-12-01T03:46:05.557Z LIVE mode: transactions will be submitted
 2026-12-01T03:46:05.558Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai + xrp · DEX quotes in bonsai
 2026-12-01T03:46:06.451Z BONSAI $0.0000009137 (thin AMM pool (1.31 XRP)) · XRP $0.9568
@@ -898,3 +893,8 @@
 2026-12-01T03:54:34.359Z replacing stale sell quote at 1.09996e+6
 2026-12-01T03:54:40.337Z posting sell quote 6.21 USDX @ 1.09990e+6
 2026-12-01T03:54:51.336Z buy quote skipped: not enough of the other asset
+2026-12-01T03:55:32.377Z BONSAI $0.0000009125 (thin AMM pool (1.31 XRP) (median of 9)) · XRP $0.9556
+2026-12-01T03:55:32.377Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 9); minting at the live market price anyway.
+2026-12-01T03:55:35.110Z replacing stale sell quote at 1.09990e+6
+2026-12-01T03:55:39.982Z posting sell quote 6.21 USDX @ 1.09921e+6
+2026-12-01T03:55:48.158Z buy quote skipped: not enough of the other asset
