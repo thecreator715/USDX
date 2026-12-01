@@ -1,5 +1,3 @@
-2026-12-01T08:32:43.797Z BONSAI $0.0000009086 (thin AMM pool (1.31 XRP) (median of 10)) · XRP $0.9515
-2026-12-01T08:32:43.798Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 10); minting at the live market price anyway.
 2026-12-01T08:32:45.881Z replacing stale sell quote at 1.10453e+6
 2026-12-01T08:32:51.825Z posting sell quote 6.21 USDX @ 1.10389e+6
 2026-12-01T08:32:58.866Z buy quote skipped: not enough of the other asset
@@ -889,7 +887,7 @@ RippledError: rate limit: units quota (2000 per 10s) exhausted, retry in ~19277m
 2026-12-01T11:37:51.147Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 11); minting at the live market price anyway.
 2026-12-01T11:38:59.382Z BONSAI $0.0000009155 (thin AMM pool (1.31 XRP) (median of 11)) · XRP $0.9587
 2026-12-01T11:38:59.382Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 11); minting at the live market price anyway.
---- run 46635234016 2026-12-01T11:41:20Z ---
+--- run 46635234016 2026-12-01T11:41:51Z ---
 2026-12-01T11:39:47.260Z LIVE mode: transactions will be submitted
 2026-12-01T11:39:47.262Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai + xrp · DEX quotes in bonsai
 2026-12-01T11:39:47.932Z BONSAI $0.0000009156 (thin AMM pool (1.31 XRP)) · XRP $0.9588
@@ -898,3 +896,5 @@ RippledError: rate limit: units quota (2000 per 10s) exhausted, retry in ~19277m
 2026-12-01T11:39:52.537Z DEX quotes skipped: receiver has 21.40 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
 2026-12-01T11:40:50.650Z BONSAI $0.0000009153 (thin AMM pool (1.31 XRP) (median of 8)) · XRP $0.9586
 2026-12-01T11:40:50.651Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 8); minting at the live market price anyway.
+2026-12-01T11:41:51.142Z BONSAI $0.0000009152 (thin AMM pool (1.31 XRP) (median of 11)) · XRP $0.9585
+2026-12-01T11:41:51.142Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 11); minting at the live market price anyway.
