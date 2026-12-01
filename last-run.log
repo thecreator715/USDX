@@ -1,5 +1,3 @@
-2026-12-01T08:48:16.474Z BONSAI $0.0000009089 (thin AMM pool (1.31 XRP) (median of 9)) · XRP $0.9518
-2026-12-01T08:48:16.474Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 9); minting at the live market price anyway.
 2026-12-01T08:48:20.068Z replacing stale sell quote at 1.10349e+6
 2026-12-01T08:48:27.650Z posting sell quote 6.21 USDX @ 1.10354e+6
 2026-12-01T08:48:36.435Z buy quote skipped: not enough of the other asset
@@ -862,7 +860,7 @@ RippledError: rate limit: units quota (2000 per 10s) exhausted, retry in ~19277m
 2026-12-01T11:58:10.453Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 11); minting at the live market price anyway.
 2026-12-01T11:59:11.132Z BONSAI $0.0000009129 (thin AMM pool (1.31 XRP) (median of 11)) · XRP $0.9559
 2026-12-01T11:59:11.132Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 11); minting at the live market price anyway.
---- run 46638589009 2026-12-01T12:15:05Z ---
+--- run 46638589009 2026-12-01T12:15:36Z ---
 2026-12-01T12:00:28.211Z LIVE mode: transactions will be submitted
 2026-12-01T12:00:28.213Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai + xrp · DEX quotes in bonsai
 2026-12-01T12:00:28.981Z BONSAI $0.0000009119 (thin AMM pool (1.31 XRP)) · XRP $0.9549
@@ -898,3 +896,5 @@ RippledError: rate limit: units quota (2000 per 10s) exhausted, retry in ~19277m
 2026-12-01T12:13:14.171Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 11); minting at the live market price anyway.
 2026-12-01T12:14:14.631Z BONSAI $0.0000009130 (thin AMM pool (1.31 XRP) (median of 11)) · XRP $0.9561
 2026-12-01T12:14:14.631Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 11); minting at the live market price anyway.
+2026-12-01T12:15:22.881Z BONSAI $0.0000009132 (thin AMM pool (1.31 XRP) (median of 11)) · XRP $0.9564
+2026-12-01T12:15:22.882Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 11); minting at the live market price anyway.
