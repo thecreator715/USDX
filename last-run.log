@@ -1,8 +1,3 @@
-2026-11-30T22:19:52.098Z posting sell quote 6.21 USDX @ 1.41812e+6
-2026-11-30T22:19:56.769Z buy quote skipped: not enough of the other asset
-2026-11-30T22:20:45.585Z BONSAI $0.0000007073 (thin AMM pool (1.16 XRP) (median of 10)) · XRP $0.9422
-2026-11-30T22:20:45.586Z note: the BONSAI price comes from a thin AMM pool (1.16 XRP) (median of 10); minting at the live market price anyway.
-2026-11-30T22:20:48.689Z replacing stale sell quote at 1.41812e+6
 2026-11-30T22:20:54.395Z posting sell quote 6.21 USDX @ 1.41805e+6
 2026-11-30T22:21:02.207Z buy quote skipped: not enough of the other asset
 2026-11-30T22:21:50.944Z BONSAI $0.0000007067 (thin AMM pool (1.16 XRP) (median of 10)) · XRP $0.9413
@@ -879,7 +874,7 @@
 2026-12-01T01:21:03.546Z replacing stale sell quote at 1.12127e+6
 2026-12-01T01:21:07.450Z posting sell quote 6.21 USDX @ 1.12169e+6
 2026-12-01T01:21:11.358Z buy quote skipped: not enough of the other asset
---- run 46549994539 2026-12-01T01:25:17Z ---
+--- run 46549994539 2026-12-01T01:25:48Z ---
 2026-12-01T01:22:10.733Z LIVE mode: transactions will be submitted
 2026-12-01T01:22:10.735Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai + xrp · DEX quotes in bonsai
 2026-12-01T01:22:11.499Z BONSAI $0.0000008944 (thin AMM pool (1.31 XRP)) · XRP $0.9366
@@ -898,3 +893,8 @@
 2026-12-01T01:24:27.559Z replacing stale sell quote at 1.12211e+6
 2026-12-01T01:24:39.654Z posting sell quote 6.21 USDX @ 1.12235e+6
 2026-12-01T01:24:45.906Z buy quote skipped: not enough of the other asset
+2026-12-01T01:25:27.270Z BONSAI $0.0000008935 (thin AMM pool (1.31 XRP) (median of 9)) · XRP $0.9357
+2026-12-01T01:25:27.270Z note: the BONSAI price comes from a thin AMM pool (1.31 XRP) (median of 9); minting at the live market price anyway.
+2026-12-01T01:25:33.198Z replacing stale sell quote at 1.12235e+6
+2026-12-01T01:25:39.657Z posting sell quote 6.21 USDX @ 1.12253e+6
+2026-12-01T01:25:46.914Z buy quote skipped: not enough of the other asset
