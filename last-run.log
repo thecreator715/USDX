@@ -1,7 +1,3 @@
-2026-12-01T23:00:51.546Z BONSAI $0.0000009166 (thin AMM pool (1.32 XRP) (median of 8)) · XRP $0.9484
-2026-12-01T23:00:51.546Z note: the BONSAI price comes from a thin AMM pool (1.32 XRP) (median of 8); minting at the live market price anyway.
-2026-12-01T23:01:53.768Z BONSAI $0.0000009172 (thin AMM pool (1.32 XRP) (median of 11)) · XRP $0.9490
-2026-12-01T23:01:53.768Z note: the BONSAI price comes from a thin AMM pool (1.32 XRP) (median of 11); minting at the live market price anyway.
 2026-12-01T23:02:55.552Z BONSAI $0.0000009169 (thin AMM pool (1.32 XRP) (median of 11)) · XRP $0.9487
 2026-12-01T23:02:55.552Z note: the BONSAI price comes from a thin AMM pool (1.32 XRP) (median of 11); minting at the live market price anyway.
 2026-12-01T23:03:57.552Z BONSAI $0.0000009162 (thin AMM pool (1.32 XRP) (median of 11)) · XRP $0.9479
@@ -812,7 +808,7 @@
 2026-12-02T04:44:08.398Z note: the BONSAI price comes from a thin AMM pool (1.32 XRP) (median of 11); minting at the live market price anyway.
 2026-12-02T04:45:08.465Z BONSAI $0.0000009179 (thin AMM pool (1.32 XRP) (median of 10)) · XRP $0.9498
 2026-12-02T04:45:08.465Z note: the BONSAI price comes from a thin AMM pool (1.32 XRP) (median of 10); minting at the live market price anyway.
---- run 46812224539 2026-12-02T04:54:19Z ---
+--- run 46812224539 2026-12-02T04:54:50Z ---
 2026-12-02T04:46:31.651Z LIVE mode: transactions will be submitted
 2026-12-02T04:46:31.653Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-02T04:46:33.698Z BONSAI $0.0000009176 (thin AMM pool (1.32 XRP)) · XRP $0.9495
@@ -898,3 +894,7 @@
 2026-12-02T04:54:08.986Z correction of 0.000385 USDX is below the 0.0005 minimum action
 2026-12-02T04:54:17.263Z bonsai/USDX pool: USDX $0.99479 (-52 bps) · reserves 84302.90 BONSAI / 0.07 USDX
 2026-12-02T04:54:17.653Z correction of 0.000385 USDX is below the 0.0005 minimum action
+2026-12-02T04:54:25.907Z bonsai/USDX pool: USDX $0.99494 (-51 bps) · reserves 84302.90 BONSAI / 0.07 USDX
+2026-12-02T04:54:26.300Z correction of 0.000373 USDX is below the 0.0005 minimum action
+2026-12-02T04:54:42.868Z bonsai/USDX pool: USDX $0.99500 (-50 bps) · reserves 84302.90 BONSAI / 0.07 USDX
+2026-12-02T04:54:43.260Z correction of 0.000369 USDX is below the 0.0005 minimum action
