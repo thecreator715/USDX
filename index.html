@@ -830,7 +830,7 @@ async function scanLedger(force){
 }
 
 /* ---------- render ---------- */
-const BUILD='20261113-0000';
+const BUILD='20261201-2120';
 const LIVE_URL='https://thecreator715.github.io/USDX/';
 function sandboxNote(){
   setNet(false); if(document.getElementById('sbNote')) return;
@@ -951,7 +951,7 @@ async function renderWalletUI(){
     if(slot==='iss'){ rows=R('USDX issued (outstanding)',S.supply?fmt(S.supply.u,4):'—','jade')+R('BONSAI supply (as issued by BONSAI)',S.supply?fmt(S.supply.b,2):'—'); }
     else{
       rows=R('BONSAI',fmt(getB(S.cfg.bCur,S.cfg.bIss),4),'brass')+R('USDX',fmt(getB(S.cfg.uCur,S.cfg.uIss),4),'jade');
-      for(const k of ['bonsai','xrp']){ const pl=await cached('amm:'+k,()=>req({command:'amm_info',asset:PAIRS[k].other(),asset2:uAsset(),ledger_index:'validated'}),20000).then(r=>r.amm).catch(()=>null);
+      for(const k of ['bonsai']){ const pl=await cached('amm:'+k,()=>req({command:'amm_info',asset:PAIRS[k].other(),asset2:uAsset(),ledger_index:'validated'}),20000).then(r=>r.amm).catch(()=>null);
         const lpl=pl&&ls.find(z=>z.account===pl.account); rows+=R('LP · '+PAIRS[k].label+(pl?'':' (no pool yet)'),pl?fmt(lpl?Number(lpl.balance):0,6):'—'); }
     }
     html.push(`<div class="card"><h3>${name}</h3><div class="addr">${addr}</div><div class="v mono" style="font:400 28px var(--display);margin:8px 0">${fmt(x,2)} XRP</div><div class="col" style="gap:6px">${rows}</div></div>`);
@@ -1321,7 +1321,7 @@ async function renderPeg(){
   }
   // pool cards with treasury LP balances
   const cards=[];
-  for(const k of ['bonsai','xrp']){
+  for(const k of ['bonsai']){
     const p=S.pools[k];
     if(!p){ cards.push(`<div class="leg"><div class="u">${PAIRS[k].label}</div><p style="color:var(--mute);margin:8px 0 0">No pool yet.</p></div>`); continue; }
     const lp=rl.find(l=>l.currency===p.lp.currency&&l.account===p.acct), mine=lp?Number(lp.balance):0, total=Number(p.lp.value), share=total>0?mine/total:0;
@@ -1405,7 +1405,7 @@ async function pegStep(manual){
   K.busy=true;
   try{
     await getPrice();
-    const kinds=['bonsai','xrp'], pools=await Promise.all(kinds.map(k=>poolInfo(k).catch(()=>null)));
+    const kinds=['bonsai'], pools=await Promise.all(kinds.map(k=>poolInfo(k).catch(()=>null)));
     const order=kinds.map((k,i)=>({k,d:pools[i]?Math.abs(pools[i].ro/pools[i].ru*unitUsd(k)-1):-1})).sort((a,b)=>b.d-a.d);
     for(const o of order) await pegOne(o.k,manual);
   }catch(e){ klog('Keeper',e.message||String(e),'err'); }
@@ -1467,7 +1467,7 @@ function spark(kind){
 function renderMonitor(){
   const box=$('#monRows'); if(!box) return;
   const tol=(+$('#kTol').value||50)/1e4, last=MON.hist[MON.hist.length-1], bad=[];
-  box.innerHTML=['bonsai','xrp'].map(k=>{
+  box.innerHTML=['bonsai'].map(k=>{
     const v=last?last[k]:null, p=S.pools&&S.pools[k];
     let st,cls;
     const emptyP=p&&S.px&&(p.ro*unitUsd(k)+p.ru)<0.5;
@@ -1491,7 +1491,7 @@ function renderMonitor(){
   $('#monAlert').innerHTML=bad.length?`<div class="note err-note">${bad.join('<br>')}</div>`:'';
   const armed=!!S.w.recv;
   $('#monMeta').textContent=(last?'Last check '+new Date(last.t).toLocaleTimeString()+' · ':'Waiting for the first check · ')+'peg band ±'+(tol*1e4).toFixed(0)+' bps · floor $0.99 · '+(S.ghFresh?'keeper running 24/7 on GitHub, re-pegging both pools automatically (this page only watches)':'waiting for the GitHub keeper log (see the keeper card below)');
-  const worst=last?['bonsai','xrp'].map(k=>last[k]).filter(v=>v!=null).reduce((a,v)=>Math.abs(v-1)>Math.abs(a-1)?v:a,1):1;
+  const worst=last?['bonsai'].map(k=>last[k]).filter(v=>v!=null).reduce((a,v)=>Math.abs(v-1)>Math.abs(a-1)?v:a,1):1;
   document.title = (worst<FLOOR||Math.abs(worst-1)>0.01)? '⚠ USDX $'+worst.toFixed(4)+' · '+TITLE0 : TITLE0;
 }
 const mlog=(ev,detail,cls)=>{ MON.log.unshift({t:Date.now(),ev,detail,cls:cls||''}); MON.log=MON.log.slice(0,80); try{ localStorage.setItem('usdx-monlog',JSON.stringify(MON.log)); }catch(e){} };
@@ -1512,7 +1512,7 @@ async function monitorStep(){
   if(MON.busy||!cfgReady()||Date.now()<MON.pause) return; MON.busy=true; MON.t0=Date.now();
   try{
     const px=await getPrice(); const row={t:Date.now()}; S.pools=S.pools||{}; const parts=[];
-    for(const k of ['bonsai','xrp']){
+    for(const k of ['bonsai']){
       const p=await poolInfo(k); S.pools[k]=p; row[k]=p&&p.ru>0?p.ro/p.ru*unitUsd(k):null;
       let q=null; try{ q=await dexQuote(k); }catch(e){} MON.dex[k]=q; row['d'+k]=q;
       const st=row[k]==null?'nopool':row[k]<FLOOR?'floor':Math.abs(row[k]-1)>(+$('#kTol').value||50)/1e4?'off':'ok';
@@ -1683,11 +1683,11 @@ async function renderPoolData(force){
     if(!S.px){ try{ await getPrice(force===true); }catch(e){} }
     if(!S.px){ live.className='pd-live err'; txt.textContent='Waiting for prices from the ledger…'; $('#pdErr').innerHTML=`<div class="note">Prices are not available yet${S.pxErr?': '+S.pxErr:''}. This page retries automatically.</div>`; PDS.busy=false; setTimeout(()=>{ if($('#p-pools').classList.contains('on')) renderPoolData(); },5000); return; }
     if(force===true){ CACHE.delete('amm:bonsai'); CACHE.delete('amm:xrp'); }
-    const res=await Promise.all(['bonsai','xrp'].map(k=>Promise.race([poolStrict(k),sleep(25000).then(()=>{ const l=S.pools&&S.pools[k]; return l?{pool:l,stale:true}:{pool:null,err:new Error('timed out waiting for the ledger')}; })]))); S.pools=S.pools||{}; const errs=[];
-    res.forEach((r,i)=>{ const k=['bonsai','xrp'][i]; if(r.pool) S.pools[k]=r.pool; else if(r.missing) S.pools[k]=null; if(r.stale) errs.push(PAIRS[k].label+' could not be refreshed, showing the last reading'); else if(!r.pool&&!r.missing) errs.push(PAIRS[k].label+' could not be read: '+(r.err&&r.err.message||'unknown error')); });
+    const res=await Promise.all(['bonsai'].map(k=>Promise.race([poolStrict(k),sleep(25000).then(()=>{ const l=S.pools&&S.pools[k]; return l?{pool:l,stale:true}:{pool:null,err:new Error('timed out waiting for the ledger')}; })]))); S.pools=S.pools||{}; const errs=[];
+    res.forEach((r,i)=>{ const k=['bonsai'][i]; if(r.pool) S.pools[k]=r.pool; else if(r.missing) S.pools[k]=null; if(r.stale) errs.push(PAIRS[k].label+' could not be refreshed, showing the last reading'); else if(!r.pool&&!r.missing) errs.push(PAIRS[k].label+' could not be read: '+(r.err&&r.err.message||'unknown error')); });
     const to=(pr,ms)=>Promise.race([pr,sleep(ms).then(()=>{throw new Error('timeout')})]); const rl=await to(lines(S.cfg.recv),12000).catch(()=>[]), ul=S.w.user?await to(lines(S.w.user.address),12000).catch(()=>[]):[];
     const tol=(+$('#kTol').value||50)/1e4, cards=[]; let tvlSum=0, vol24=0, fees24=0, mineUsd=0, worst=0, wk=null, swaps=0;
-    for(const k of ['bonsai','xrp']){
+    for(const k of ['bonsai']){
       const p=S.pools[k], r=res[k==='bonsai'?0:1];
       if(!p){ cards.push(r.missing?`<div class="pd-card" style="cursor:default"><div class="pd-h"><h3>${PAIRS[k].label}</h3><span class="tag wait">No pool yet</span></div><p style="color:var(--mute);margin:0">This pool has not been created. Create it from the receiver on the Peg &amp; Pools page.</p></div>`:`<div class="pd-card" style="cursor:default"><div class="pd-h"><h3>${PAIRS[k].label}</h3><span class="tag bad">Read failed</span></div><p style="color:var(--mute);margin:0">The ledger did not answer. Retrying automatically.</p></div>`); continue; }
       const a=PD[k]||null, uu=unitUsd(k), price=p.ro/p.ru*uu, tvl=p.ro*uu+p.ru, dev=price-1;
@@ -1737,7 +1737,7 @@ async function renderPoolData(force){
     ].map(t=>`<div class="pd-tile"><div class="l">${t[0]}</div><div class="n mono">${t[1]}</div><div class="t">${t[2]}</div></div>`).join('');
     $('#impRows').innerHTML=[10,100,1000,10000,100000].map(T=>{ const c=(k,sell)=>{ const p=S.pools&&S.pools[k]; if(!p) return '—'; const v=impact(p,T,sell); return v==null?'<span class="brass">Exceeds pool</span>':'<span class="'+(v>0.05?'brass':'')+'">'+(v*100).toFixed(2)+'%</span>'; }; return `<tr><td class="mono">${fmt(T,0)} USDX</td><td class="mono">${c('bonsai',true)}</td><td class="mono">${c('bonsai',false)}</td><td class="mono">${c('xrp',true)}</td><td class="mono">${c('xrp',false)}</td></tr>`; }).join('');
     pdChart(); renderPoolRows();
-    PDS.act=PDS.act||{}; for(const k of ['bonsai','xrp']){ if(S.pools[k]&&!PD[k]&&!PDS.act[k]){ PDS.act[k]=1; loadPoolActivity(k).then(()=>{ PDS.act[k]=0; if($('#p-pools').classList.contains('on')){ renderPoolData(); } },()=>{ setTimeout(()=>{PDS.act[k]=0;},30000); }); } }
+    PDS.act=PDS.act||{}; for(const k of ['bonsai']){ if(S.pools[k]&&!PD[k]&&!PDS.act[k]){ PDS.act[k]=1; loadPoolActivity(k).then(()=>{ PDS.act[k]=0; if($('#p-pools').classList.contains('on')){ renderPoolData(); } },()=>{ setTimeout(()=>{PDS.act[k]=0;},30000); }); } }
     PDS.at=Date.now(); PDS.err=errs.length?errs.join(' · '):null;
     $('#pdErr').innerHTML=errs.length?`<div class="note">${errs.join('<br>')}. Retrying automatically.</div>`:'';
     live.className='pd-live'+(errs.length?' off':''); txt.textContent='Live from the XRP Ledger · updated '+new Date().toLocaleTimeString()+' · refreshes every 30 s';

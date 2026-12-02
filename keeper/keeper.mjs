@@ -18,7 +18,7 @@ for (const f of [new URL('./.env', import.meta.url), new URL('../.env', import.m
 const E = process.env, LIVE = E.LIVE === '1';
 const K = {
   band: (+E.BAND_BPS || 50) / 1e4, tight: (+E.PEG_TIGHT_BPS || 10) / 1e4, maxPct: (+E.MAX_TRADE_PCT || 20) / 100, slip: (+E.SLIP_BPS || 100) / 1e4,
-  every: (+E.INTERVAL_SEC || 30) * 1000, pool: E.DEX_POOL || E.PEG_POOL_PRIMARY || 'bonsai', pegPools: (!E.PEG_POOL || E.PEG_POOL === 'both') ? ['bonsai', 'xrp'] : [E.PEG_POOL],
+  every: (+E.INTERVAL_SEC || 30) * 1000, pool: E.DEX_POOL || E.PEG_POOL_PRIMARY || 'bonsai', pegPools: E.PEG_POOL === 'both' ? ['bonsai', 'xrp'] : [E.PEG_POOL || 'bonsai'],
   hook: E.ALERT_WEBHOOK || '', floor: +E.PEG_FLOOR || 0.99,
   dexSize: +E.DEX_SIZE_USD || 500, dexSp: (+E.DEX_SPREAD_BPS || 30) / 1e4, ratio: +C.collateralRatioPercent || 100,
 };
@@ -188,7 +188,7 @@ async function pegStep(px, kind, depth = 0) {
   const uu = kind === 'xrp' ? px.xrpUsd : px.bonsaiUsd, pool = await poolInfo(kind), nm = kind === 'xrp' ? 'XRP' : 'BONSAI';
   if (!pool) return log(`no ${kind}/USDX pool yet`);
   const price = pool.ro / pool.ru * uu;
-  const poolUsd = pool.ro * uu + pool.ru, MINPOOL = +E.MIN_POOL_USD || 0.5;
+  const poolUsd = pool.ro * uu + pool.ru, MINPOOL = +E.MIN_POOL_USD || 0.05;
   if (!(poolUsd >= MINPOOL)) { EPISODE[kind] = false; if (Date.now() - (pegStep.warn || 0) > 300000) { pegStep.warn = Date.now(); log(`${kind}/USDX pool holds only $${poolUsd.toFixed(4)}: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with ${nm} and USDX together.`); } return 'ok'; }
   if (OFFBAND || Math.abs(price - 1) > K.band || Date.now() - (pegStep.last || 0) > 60000) { pegStep.last = Date.now(); log(`${kind}/USDX pool: USDX $${price.toFixed(5)} (${((price - 1) * 1e4).toFixed(0)} bps) · reserves ${pool.ro.toFixed(2)} ${nm} / ${pool.ru.toFixed(2)} USDX`); }
   if (price < K.floor) await alert(`USDX is $${price.toFixed(4)} in the ${kind}/USDX pool, below the $${K.floor} floor`);
