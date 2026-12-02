@@ -181,7 +181,7 @@ async function alert(msg) {
 const MINT_ON = E.PEG_MINT === '1';   // OFF: the keeper no longer, on its own, burns BONSAI to mint USDX
 const lpBal = async (pool) => { const ls = await lines(recv.address); const l = ls.find(z => z.account === pool.acct); return l ? Number(l.balance) : 0; };
 const fmt6 = n => Number(n).toFixed(6);
-const MIN_ACT = +E.PEG_MIN_USDX || 0.0005;   // pools are small, so corrections of a fraction of a cent matter
+const MIN_ACT = +E.PEG_MIN_USDX || 0.00002;   // pools are small, so corrections of a fraction of a cent matter
 const EPISODE = {}, DEV = {};
 let OFFBAND = false;   // set while any pool is outside the band: the keeper then loops fast until it is restored
 async function pegStep(px, kind, depth = 0) {
