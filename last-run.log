@@ -1,6 +1,3 @@
-2026-12-02T04:04:55.227Z note: the BONSAI price comes from a thin AMM pool (1.32 XRP) (median of 11); minting at the live market price anyway.
-2026-12-02T04:06:02.569Z BONSAI $0.0000009140 (thin AMM pool (1.32 XRP) (median of 11)) · XRP $0.9457
-2026-12-02T04:06:02.569Z note: the BONSAI price comes from a thin AMM pool (1.32 XRP) (median of 11); minting at the live market price anyway.
 2026-12-02T04:07:09.267Z BONSAI $0.0000009140 (thin AMM pool (1.32 XRP) (median of 11)) · XRP $0.9457
 2026-12-02T04:07:09.267Z note: the BONSAI price comes from a thin AMM pool (1.32 XRP) (median of 11); minting at the live market price anyway.
 --- run 46805180420 2026-12-02T04:28:19Z ---
@@ -864,7 +861,7 @@
 2026-12-02T07:51:05.291Z bonsai/USDX pool: USDX $1.00324 (32 bps) · reserves 82291.53 BONSAI / 0.07 USDX
 2026-12-02T07:51:46.330Z BONSAI $0.0000008657 (thin AMM pool (1.29 XRP) (median of 11)) · XRP $0.9455
 2026-12-02T07:51:46.331Z note: the BONSAI price comes from a thin AMM pool (1.29 XRP) (median of 11); minting at the live market price anyway.
---- run 46833443776 2026-12-02T08:02:06Z ---
+--- run 46833443776 2026-12-02T08:02:38Z ---
 2026-12-02T07:52:43.533Z LIVE mode: transactions will be submitted
 2026-12-02T07:52:43.534Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-02T07:52:44.325Z BONSAI $0.0000008656 (thin AMM pool (1.29 XRP)) · XRP $0.9453
@@ -898,3 +895,6 @@
 2026-12-02T08:01:13.818Z USDX above $1: depositing 0.000558 treasury USDX into the pool
 2026-12-02T08:01:20.102Z after rebalancing: USDX $1.00000 in the bonsai pool
 2026-12-02T08:01:28.302Z bonsai/USDX restored to $0.99994
+2026-12-02T08:02:09.462Z BONSAI $0.0000008738 (thin AMM pool (1.29 XRP) (median of 10)) · XRP $0.9543
+2026-12-02T08:02:09.463Z note: the BONSAI price comes from a thin AMM pool (1.29 XRP) (median of 10); minting at the live market price anyway.
+2026-12-02T08:02:20.125Z bonsai/USDX pool: USDX $1.00300 (30 bps) · reserves 82291.53 BONSAI / 0.07 USDX
