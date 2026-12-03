@@ -1,7 +1,3 @@
-2026-12-03T08:14:39.698Z bonsai/USDX pool: USDX $0.99923 (-8 bps) · reserves 76492.96 BONSAI / 0.06 USDX
-2026-12-03T08:14:56.154Z BONSAI $0.0000008226 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.9011
-2026-12-03T08:14:56.154Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
-2026-12-03T08:15:39.965Z bonsai/USDX pool: USDX $0.99950 (-5 bps) · reserves 76492.96 BONSAI / 0.06 USDX
 2026-12-03T08:15:56.441Z BONSAI $0.0000008236 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.9021
 2026-12-03T08:15:56.442Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 --- run 47062099735 2026-12-03T08:37:42Z ---
@@ -853,7 +849,7 @@
 2026-12-03T12:03:03.144Z bonsai/USDX pool: USDX $1.00103 (10 bps) · reserves 40131.31 BONSAI / 0.03 USDX
 2026-12-03T12:03:27.883Z BONSAI $0.0000007907 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.8683
 2026-12-03T12:03:27.883Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
---- run 47098725965 2026-12-03T12:12:22Z ---
+--- run 47098725965 2026-12-03T12:12:53Z ---
 2026-12-03T12:04:32.736Z LIVE mode: transactions will be submitted
 2026-12-03T12:04:32.738Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-03T12:04:33.382Z BONSAI $0.0000007910 (thin AMM pool (1.28 XRP)) · XRP $0.8687
@@ -898,3 +894,7 @@
 2026-12-03T12:12:02.268Z USDX above $1: depositing 0.000267 treasury USDX into the pool
 2026-12-03T12:12:10.767Z after rebalancing: USDX $0.99999 in the bonsai pool
 2026-12-03T12:12:19.392Z USDX below $1: withdrawing 0.000061 USDX from the pool with the treasury's LP tokens (100.00% of the pool)
+2026-12-03T12:12:25.895Z after rebalancing: USDX $1.00001 in the bonsai pool
+2026-12-03T12:12:34.837Z USDX below $1: withdrawing 0.000056 USDX from the pool with the treasury's LP tokens (100.00% of the pool)
+2026-12-03T12:12:41.731Z after rebalancing: USDX $0.99999 in the bonsai pool
+2026-12-03T12:12:49.966Z bonsai/USDX restored to $0.99988
