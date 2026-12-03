@@ -1,10 +1,3 @@
-2026-12-03T04:46:35.415Z note: the BONSAI price comes from a thin AMM pool (1.29 XRP) (median of 11); minting at the live market price anyway.
-2026-12-03T04:46:45.787Z bonsai/USDX pool: USDX $0.99644 (-36 bps) · reserves 80430.94 BONSAI / 0.07 USDX
-2026-12-03T04:47:43.184Z BONSAI $0.0000008446 (thin AMM pool (1.29 XRP) (median of 11)) · XRP $0.9224
-2026-12-03T04:47:43.184Z note: the BONSAI price comes from a thin AMM pool (1.29 XRP) (median of 11); minting at the live market price anyway.
-2026-12-03T04:47:45.919Z bonsai/USDX pool: USDX $0.99498 (-50 bps) · reserves 80430.94 BONSAI / 0.07 USDX
-2026-12-03T04:47:46.187Z USDX below $1: withdrawing 0.000343 USDX from the pool with the treasury's LP tokens (100.00% of the pool)
-2026-12-03T04:47:56.958Z after rebalancing: USDX $1.00000 in the bonsai pool
 2026-12-03T04:48:05.193Z bonsai/USDX restored to $0.99962
 2026-12-03T04:48:46.348Z BONSAI $0.0000008449 (thin AMM pool (1.29 XRP) (median of 10)) · XRP $0.9227
 2026-12-03T04:48:46.348Z note: the BONSAI price comes from a thin AMM pool (1.29 XRP) (median of 10); minting at the live market price anyway.
@@ -898,3 +891,10 @@
 2026-12-03T09:17:34.749Z BONSAI $0.0000008173 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8952
 2026-12-03T09:17:34.749Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-03T09:18:25.650Z bonsai/USDX pool: USDX $0.99744 (-26 bps) · reserves 76492.96 BONSAI / 0.06 USDX
+--- run 47071454321 2026-12-03T09:19:48Z ---
+2026-12-03T09:19:18.302Z LIVE mode: transactions will be submitted
+2026-12-03T09:19:18.303Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
+2026-12-03T09:19:19.099Z BONSAI $0.0000008170 (thin AMM pool (1.28 XRP)) · XRP $0.8949
+2026-12-03T09:19:19.099Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP); minting at the live market price anyway.
+2026-12-03T09:19:25.663Z bonsai/USDX pool: USDX $0.99739 (-26 bps) · reserves 76492.96 BONSAI / 0.06 USDX
+2026-12-03T09:19:25.851Z DEX quotes skipped: receiver has 21.20 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
