@@ -1,5 +1,3 @@
-2026-12-03T09:38:41.333Z after rebalancing: USDX $0.99999 in the bonsai pool
-2026-12-03T09:38:49.635Z bonsai/USDX restored to $1.00067
 2026-12-03T09:38:57.873Z BONSAI $0.0000008082 (thin AMM pool (1.28 XRP) (median of 8)) · XRP $0.8852
 2026-12-03T09:38:57.873Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 8); minting at the live market price anyway.
 2026-12-03T09:39:16.970Z bonsai/USDX pool: USDX $1.00084 (8 bps) · reserves 76492.96 BONSAI / 0.06 USDX
@@ -868,7 +866,7 @@
 2026-12-03T13:25:16.884Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-03T13:26:22.303Z BONSAI $0.0000007821 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.8597
 2026-12-03T13:26:22.303Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
---- run 47112291531 2026-12-03T13:38:16Z ---
+--- run 47112291531 2026-12-03T13:38:48Z ---
 2026-12-03T13:27:11.261Z LIVE mode: transactions will be submitted
 2026-12-03T13:27:11.262Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-03T13:27:12.218Z BONSAI $0.0000007815 (thin AMM pool (1.28 XRP)) · XRP $0.8590
@@ -898,3 +896,5 @@
 2026-12-03T13:37:31.518Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-03T13:37:39.233Z bonsai/USDX pool holds only $0.0496: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
 2026-12-03T13:37:39.266Z DEX quotes skipped: receiver has 20.92 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
+2026-12-03T13:38:36.093Z BONSAI $0.0000007801 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8576
+2026-12-03T13:38:36.093Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
