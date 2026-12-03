@@ -1,19 +1,3 @@
-2026-12-03T17:04:09.176Z DEX quotes skipped: receiver has 20.91 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
-2026-12-03T17:05:06.722Z BONSAI $0.0000007960 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8750
-2026-12-03T17:05:06.722Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
-2026-12-03T17:06:07.952Z BONSAI $0.0000007967 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8758
-2026-12-03T17:06:07.952Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
-2026-12-03T17:07:09.871Z BONSAI $0.0000007961 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8750
-2026-12-03T17:07:09.871Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
-2026-12-03T17:08:13.189Z BONSAI $0.0000007942 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8730
-2026-12-03T17:08:13.190Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
-2026-12-03T17:08:48.440Z bonsai/USDX pool holds only $0.0479: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
-2026-12-03T17:09:21.273Z BONSAI $0.0000007943 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8731
-2026-12-03T17:09:21.274Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
-2026-12-03T17:10:22.620Z BONSAI $0.0000007948 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8737
-2026-12-03T17:10:22.620Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
-2026-12-03T17:11:28.722Z BONSAI $0.0000007943 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.8731
-2026-12-03T17:11:28.722Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
 2026-12-03T17:12:30.050Z BONSAI $0.0000007940 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8728
 2026-12-03T17:12:30.050Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 --- run 47155990510 2026-12-03T17:34:42Z ---
@@ -857,7 +841,7 @@ RippledError: rate limit: units quota (10000 per 60s) exhausted, retry in ~7668m
 2026-12-03T23:02:07.397Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-03T23:03:11.366Z BONSAI $0.0000007812 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8587
 2026-12-03T23:03:11.366Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
---- run 47220293315 2026-12-03T23:20:29Z ---
+--- run 47220293315 2026-12-03T23:21:00Z ---
 2026-12-03T23:03:46.133Z LIVE mode: transactions will be submitted
 2026-12-03T23:03:46.134Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-03T23:03:46.926Z BONSAI $0.0000007801 (thin AMM pool (1.28 XRP)) · XRP $0.8575
@@ -898,3 +882,19 @@ RippledError: rate limit: units quota (10000 per 60s) exhausted, retry in ~7668m
 2026-12-03T23:19:03.215Z bonsai/USDX pool holds only $0.0475: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
 2026-12-03T23:19:27.854Z BONSAI $0.0000007799 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8573
 2026-12-03T23:19:27.854Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
+2026-12-03T23:20:35.912Z BONSAI $0.0000007788 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8560
+2026-12-03T23:20:35.912Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
+RippledError: The server is too busy to help you now.
+  data: {
+    error: 'tooBusy',
+    error_code: 9,
+    error_message: 'The server is too busy to help you now.',
+    status: 'error',
+    type: 'response',
+    id: 0,
+    api_version: 2,
+    request: { command: 'server_info', api_version: 2, id: 0 },
+    warnings: [ [Object] ]
+  }
+}
+2026-12-03T23:20:44.662Z no bonsai/USDX pool yet
