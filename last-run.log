@@ -1,10 +1,3 @@
-2026-12-03T10:01:16.443Z bonsai/USDX pool: USDX $0.91275 (-873 bps) · reserves 45209.16 BONSAI / 0.04 USDX
-2026-12-03T10:01:16.443Z ALERT: USDX is $0.9127 in the bonsai/USDX pool, below the $0.99 floor
-2026-12-03T10:01:16.843Z USDX below $1: withdrawing 0.003468 USDX from the pool with the treasury's LP tokens (100.00% of the pool)
-2026-12-03T10:01:24.667Z after rebalancing: USDX $1.00000 in the bonsai pool
-2026-12-03T10:01:32.950Z bonsai/USDX pool: USDX $0.93097 (-690 bps) · reserves 43593.93 BONSAI / 0.04 USDX
-2026-12-03T10:01:32.950Z ALERT: USDX is $0.9310 in the bonsai/USDX pool, below the $0.99 floor
-2026-12-03T10:01:33.356Z USDX below $1: withdrawing 0.002598 USDX from the pool with the treasury's LP tokens (100.00% of the pool)
 2026-12-03T10:01:39.950Z after rebalancing: USDX $1.00001 in the bonsai pool
 2026-12-03T10:01:48.144Z BONSAI $0.0000008040 (thin AMM pool (1.29 XRP) (median of 5)) · XRP $0.8787
 2026-12-03T10:01:48.144Z note: the BONSAI price comes from a thin AMM pool (1.29 XRP) (median of 5); minting at the live market price anyway.
@@ -898,3 +891,10 @@
 2026-12-03T14:47:46.121Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-03T14:48:48.036Z BONSAI $0.0000007966 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8756
 2026-12-03T14:48:48.036Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
+--- run 47127153174 2026-12-03T14:50:17Z ---
+2026-12-03T14:49:47.046Z LIVE mode: transactions will be submitted
+2026-12-03T14:49:47.048Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
+2026-12-03T14:49:47.647Z BONSAI $0.0000007947 (thin AMM pool (1.28 XRP)) · XRP $0.8735
+2026-12-03T14:49:47.647Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP); minting at the live market price anyway.
+2026-12-03T14:49:52.042Z bonsai/USDX pool holds only $0.0479: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
+2026-12-03T14:49:52.175Z DEX quotes skipped: receiver has 20.91 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
