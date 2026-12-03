@@ -1,10 +1,3 @@
-2026-12-03T12:17:08.718Z after rebalancing: USDX $0.99999 in the bonsai pool
-2026-12-03T12:17:16.897Z BONSAI $0.0000007848 (thin AMM pool (1.29 XRP) (median of 9)) · XRP $0.8619
-2026-12-03T12:17:16.897Z note: the BONSAI price comes from a thin AMM pool (1.29 XRP) (median of 9); minting at the live market price anyway.
-2026-12-03T12:17:24.144Z bonsai/USDX pool: USDX $1.00518 (52 bps) · reserves 38422.09 BONSAI / 0.03 USDX
-2026-12-03T12:17:24.487Z USDX above $1: depositing 0.000156 treasury USDX into the pool
-2026-12-03T12:17:32.918Z after rebalancing: USDX $0.99998 in the bonsai pool
-2026-12-03T12:17:41.531Z USDX above $1: depositing 0.000111 treasury USDX into the pool
 2026-12-03T12:17:56.714Z after rebalancing: USDX $1.00002 in the bonsai pool
 2026-12-03T12:18:04.950Z bonsai/USDX pool: USDX $1.00605 (61 bps) · reserves 38422.09 BONSAI / 0.03 USDX
 2026-12-03T12:18:05.298Z USDX above $1: depositing 0.000183 treasury USDX into the pool
@@ -898,3 +891,10 @@
 2026-12-03T18:14:34.624Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-03T18:15:41.370Z BONSAI $0.0000007686 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.8449
 2026-12-03T18:15:41.370Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
+--- run 47167955032 2026-12-03T18:16:32Z ---
+2026-12-03T18:16:02.661Z LIVE mode: transactions will be submitted
+2026-12-03T18:16:02.663Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
+2026-12-03T18:16:03.405Z BONSAI $0.0000007676 (thin AMM pool (1.28 XRP)) · XRP $0.8438
+2026-12-03T18:16:03.405Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP); minting at the live market price anyway.
+2026-12-03T18:16:07.430Z bonsai/USDX pool holds only $0.0471: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
+2026-12-03T18:16:07.595Z DEX quotes skipped: receiver has 20.91 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
