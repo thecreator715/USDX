@@ -1,8 +1,3 @@
-2026-12-06T07:15:25.147Z buy quote skipped: not enough of the other asset
-2026-12-06T07:16:06.405Z BONSAI $0.0000006750 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7420
-2026-12-06T07:16:06.405Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
-2026-12-06T07:16:09.650Z replacing stale sell quote at 1.48848e+6
-2026-12-06T07:16:16.104Z posting sell quote 6.46 USDX @ 1.48587e+6
 2026-12-06T07:16:23.757Z buy quote skipped: not enough of the other asset
 2026-12-06T07:16:32.150Z bonsai/USDX pool holds only $0.0443: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
 2026-12-06T07:17:13.428Z BONSAI $0.0000006738 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7407
@@ -842,7 +837,7 @@
 2026-12-06T10:04:00.893Z replacing stale sell quote at 1.47504e+6
 2026-12-06T10:04:08.427Z posting sell quote 6.46 USDX @ 1.47218e+6
 2026-12-06T10:04:15.898Z buy quote skipped: not enough of the other asset
---- run 47634747486 2026-12-06T10:16:07Z ---
+--- run 47634747486 2026-12-06T10:16:39Z ---
 2026-12-06T10:05:38.419Z LIVE mode: transactions will be submitted
 2026-12-06T10:05:38.421Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-06T10:05:38.952Z BONSAI $0.0000006797 (thin AMM pool (1.28 XRP)) · XRP $0.7471
@@ -898,3 +893,8 @@
 2026-12-06T10:15:24.597Z posting sell quote 6.46 USDX @ 1.47791e+6
 2026-12-06T10:15:32.294Z buy quote skipped: not enough of the other asset
 2026-12-06T10:15:48.841Z bonsai/USDX pool holds only $0.0444: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
+2026-12-06T10:16:13.562Z BONSAI $0.0000006789 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7463
+2026-12-06T10:16:13.563Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
+2026-12-06T10:16:17.559Z replacing stale sell quote at 1.47791e+6
+2026-12-06T10:16:22.831Z posting sell quote 6.46 USDX @ 1.47731e+6
+2026-12-06T10:16:30.520Z buy quote skipped: not enough of the other asset
