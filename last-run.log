@@ -1,8 +1,3 @@
-2026-12-06T18:50:34.872Z replacing stale sell quote at 1.43436e+6
-2026-12-06T18:50:43.403Z posting sell quote 6.46 USDX @ 1.43398e+6
-2026-12-06T18:50:50.762Z buy quote skipped: not enough of the other asset
-2026-12-06T18:51:31.860Z BONSAI $0.0000006995 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7690
-2026-12-06T18:51:31.860Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
 2026-12-06T18:51:36.542Z replacing stale sell quote at 1.43398e+6
 2026-12-06T18:51:41.679Z posting sell quote 6.46 USDX @ 1.43380e+6
 2026-12-06T18:51:49.062Z buy quote skipped: not enough of the other asset
@@ -858,7 +853,7 @@
 2026-12-06T21:44:01.238Z replacing stale sell quote at 1.42141e+6
 2026-12-06T21:44:06.953Z posting sell quote 6.46 USDX @ 1.42242e+6
 2026-12-06T21:44:14.809Z buy quote skipped: not enough of the other asset
---- run 47703715557 2026-12-06T21:52:34Z ---
+--- run 47703715557 2026-12-06T21:53:06Z ---
 2026-12-06T21:45:12.993Z LIVE mode: transactions will be submitted
 2026-12-06T21:45:12.995Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-06T21:45:13.923Z BONSAI $0.0000007047 (thin AMM pool (1.28 XRP)) · XRP $0.7746
@@ -898,3 +893,8 @@
 2026-12-06T21:51:38.066Z replacing stale sell quote at 1.42279e+6
 2026-12-06T21:51:44.190Z posting sell quote 6.46 USDX @ 1.42288e+6
 2026-12-06T21:51:51.405Z buy quote skipped: not enough of the other asset
+2026-12-06T21:52:41.427Z BONSAI $0.0000007050 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7750
+2026-12-06T21:52:41.427Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
+2026-12-06T21:52:51.141Z replacing stale sell quote at 1.42288e+6
+2026-12-06T21:52:57.261Z posting sell quote 6.46 USDX @ 1.42260e+6
+2026-12-06T21:53:04.538Z buy quote skipped: not enough of the other asset
