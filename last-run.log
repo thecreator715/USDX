@@ -1,12 +1,3 @@
-2026-12-07T00:11:47.615Z buy quote skipped: not enough of the other asset
-2026-12-07T00:12:36.913Z BONSAI $0.0000007042 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7741
-2026-12-07T00:12:36.913Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
-2026-12-07T00:12:39.175Z replacing stale sell quote at 1.42897e+6
-2026-12-07T00:12:45.185Z posting sell quote 6.46 USDX @ 1.42435e+6
-2026-12-07T00:12:53.298Z buy quote skipped: not enough of the other asset
-2026-12-07T00:13:42.452Z BONSAI $0.0000007038 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7736
-2026-12-07T00:13:42.453Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
-2026-12-07T00:13:46.375Z replacing stale sell quote at 1.42435e+6
 2026-12-07T00:13:51.368Z posting sell quote 6.46 USDX @ 1.42509e+6
 2026-12-07T00:13:58.395Z buy quote skipped: not enough of the other asset
 2026-12-07T00:14:31.168Z bonsai/USDX pool holds only $0.0452: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
@@ -898,3 +889,12 @@
 2026-12-07T03:13:36.229Z replacing stale sell quote at 1.41958e+6
 2026-12-07T03:13:44.591Z posting sell quote 6.46 USDX @ 1.42141e+6
 2026-12-07T03:13:51.876Z buy quote skipped: not enough of the other asset
+--- run 47738659649 2026-12-07T03:14:44Z ---
+2026-12-07T03:14:14.944Z LIVE mode: transactions will be submitted
+2026-12-07T03:14:14.945Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
+2026-12-07T03:14:15.478Z BONSAI $0.0000007066 (thin AMM pool (1.28 XRP)) · XRP $0.7768
+2026-12-07T03:14:15.478Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP); minting at the live market price anyway.
+2026-12-07T03:14:22.788Z bonsai/USDX pool holds only $0.0453: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
+2026-12-07T03:14:23.212Z replacing stale sell quote at 1.42141e+6
+2026-12-07T03:14:30.855Z posting sell quote 6.46 USDX @ 1.41940e+6
+2026-12-07T03:14:38.490Z buy quote skipped: not enough of the other asset
