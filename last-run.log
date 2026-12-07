@@ -1,8 +1,3 @@
-2026-12-06T20:58:18.922Z buy quote skipped: not enough of the other asset
-2026-12-06T20:58:27.196Z bonsai/USDX pool holds only $0.0453: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
-2026-12-06T20:59:08.568Z BONSAI $0.0000007090 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7793
-2026-12-06T20:59:08.568Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
-2026-12-06T20:59:12.434Z replacing stale sell quote at 1.41512e+6
 2026-12-06T20:59:20.062Z posting sell quote 6.46 USDX @ 1.41476e+6
 2026-12-06T20:59:27.724Z buy quote skipped: not enough of the other asset
 2026-12-06T21:00:09.205Z BONSAI $0.0000007085 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7789
@@ -837,7 +832,7 @@
 2026-12-06T23:47:20.807Z replacing stale sell quote at 1.43595e+6
 2026-12-06T23:47:28.007Z posting sell quote 6.46 USDX @ 1.43604e+6
 2026-12-06T23:47:35.056Z buy quote skipped: not enough of the other asset
---- run 47716367725 2026-12-07T00:00:08Z ---
+--- run 47716367725 2026-12-07T00:00:40Z ---
 2026-12-06T23:48:37.194Z LIVE mode: transactions will be submitted
 2026-12-06T23:48:37.195Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-06T23:48:37.772Z BONSAI $0.0000006992 (thin AMM pool (1.28 XRP)) · XRP $0.7685
@@ -898,3 +893,8 @@
 2026-12-06T23:59:07.436Z replacing stale sell quote at 1.43036e+6
 2026-12-06T23:59:12.778Z posting sell quote 6.46 USDX @ 1.43147e+6
 2026-12-06T23:59:20.420Z buy quote skipped: not enough of the other asset
+2026-12-07T00:00:10.232Z BONSAI $0.0000007002 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7697
+2026-12-07T00:00:10.232Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
+2026-12-07T00:00:16.432Z replacing stale sell quote at 1.43147e+6
+2026-12-07T00:00:21.705Z posting sell quote 6.46 USDX @ 1.43240e+6
+2026-12-07T00:00:29.357Z buy quote skipped: not enough of the other asset
