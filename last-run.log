@@ -1,5 +1,3 @@
-2026-12-07T00:44:58.829Z buy quote skipped: not enough of the other asset
-2026-12-07T00:45:06.993Z bonsai/USDX pool holds only $0.0452: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
 2026-12-07T00:45:47.702Z BONSAI $0.0000007035 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7733
 2026-12-07T00:45:47.702Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
 2026-12-07T00:45:50.858Z replacing stale sell quote at 1.42500e+6
@@ -868,7 +866,7 @@
 2026-12-07T03:53:57.547Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-07T03:55:05.101Z BONSAI $0.0000007062 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7763
 2026-12-07T03:55:05.101Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
---- run 47743375757 2026-12-07T04:07:16Z ---
+--- run 47743375757 2026-12-07T04:07:47Z ---
 2026-12-07T03:55:49.653Z LIVE mode: transactions will be submitted
 2026-12-07T03:55:49.654Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-07T03:55:50.573Z BONSAI $0.0000007065 (thin AMM pool (1.28 XRP)) · XRP $0.7766
@@ -898,3 +896,5 @@
 2026-12-07T04:06:27.972Z BONSAI $0.0000007058 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7758
 2026-12-07T04:06:27.972Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-07T04:06:31.200Z DEX quotes skipped: receiver has 21.40 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
+2026-12-07T04:07:28.164Z BONSAI $0.0000007058 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7759
+2026-12-07T04:07:28.164Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
