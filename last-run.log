@@ -1,10 +1,3 @@
-2026-12-07T01:55:50.900Z posting sell quote 6.46 USDX @ 1.43791e+6
-2026-12-07T01:55:58.549Z buy quote skipped: not enough of the other asset
-2026-12-07T01:56:47.209Z BONSAI $0.0000007003 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7698
-2026-12-07T01:56:47.209Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
-2026-12-07T01:56:49.333Z replacing stale sell quote at 1.43791e+6
-2026-12-07T01:56:53.968Z posting sell quote 6.46 USDX @ 1.43231e+6
-2026-12-07T01:57:01.600Z buy quote skipped: not enough of the other asset
 2026-12-07T01:57:41.906Z bonsai/USDX pool holds only $0.0451: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
 2026-12-07T01:57:49.943Z BONSAI $0.0000007004 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.7699
 2026-12-07T01:57:49.943Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
@@ -898,3 +891,10 @@
 2026-12-07T06:38:18.018Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-07T06:39:25.220Z BONSAI $0.0000007215 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7931
 2026-12-07T06:39:25.220Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
+--- run 47762894658 2026-12-07T06:41:01Z ---
+2026-12-07T06:40:30.910Z LIVE mode: transactions will be submitted
+2026-12-07T06:40:30.911Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
+2026-12-07T06:40:31.803Z BONSAI $0.0000007226 (thin AMM pool (1.28 XRP)) · XRP $0.7943
+2026-12-07T06:40:31.803Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP); minting at the live market price anyway.
+2026-12-07T06:40:37.052Z bonsai/USDX pool holds only $0.0457: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
+2026-12-07T06:40:37.088Z DEX quotes skipped: receiver has 21.40 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
