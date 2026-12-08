@@ -1,5 +1,3 @@
-2026-12-08T16:58:58.404Z BONSAI $0.0000007116 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7827
-2026-12-08T16:58:58.404Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-08T16:59:59.441Z BONSAI $0.0000007119 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7831
 2026-12-08T16:59:59.441Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-08T17:01:05.721Z BONSAI $0.0000007139 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.7853
@@ -891,10 +889,12 @@
 2026-12-08T23:20:48.467Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-08T23:21:48.915Z BONSAI $0.0000007201 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7922
 2026-12-08T23:21:48.915Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
---- run 48182701907 2026-12-08T23:24:36Z ---
+--- run 48182701907 2026-12-08T23:25:07Z ---
 2026-12-08T23:23:34.015Z LIVE mode: transactions will be submitted
 2026-12-08T23:23:34.016Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-08T23:23:34.902Z BONSAI $0.0000007198 (thin AMM pool (1.28 XRP)) · XRP $0.7919
 2026-12-08T23:23:34.902Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP); minting at the live market price anyway.
 2026-12-08T23:23:43.822Z bonsai/USDX pool holds only $0.0457: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
 2026-12-08T23:23:43.911Z DEX quotes skipped: receiver has 21.40 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
+2026-12-08T23:24:41.176Z BONSAI $0.0000007192 (thin AMM pool (1.28 XRP) (median of 8)) · XRP $0.7912
+2026-12-08T23:24:41.176Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 8); minting at the live market price anyway.
