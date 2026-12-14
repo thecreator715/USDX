@@ -1,5 +1,3 @@
-2026-12-13T20:00:30.202Z bonsai/USDX pool holds only $0.0456: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
-2026-12-13T20:00:54.756Z BONSAI $0.0000007174 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7890
 2026-12-13T20:00:54.756Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-13T20:00:59.290Z DEX quotes skipped: receiver has 21.40 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
 2026-12-13T20:01:56.413Z BONSAI $0.0000007168 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7883
@@ -884,7 +882,7 @@
 2026-12-14T02:20:20.295Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
 2026-12-14T02:21:24.692Z BONSAI $0.0000007170 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7885
 2026-12-14T02:21:24.692Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
---- run 49195571476 2026-12-14T02:26:13Z ---
+--- run 49195571476 2026-12-14T02:26:44Z ---
 2026-12-14T02:22:04.225Z LIVE mode: transactions will be submitted
 2026-12-14T02:22:04.227Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-14T02:22:04.852Z BONSAI $0.0000007179 (thin AMM pool (1.28 XRP)) · XRP $0.7895
@@ -898,3 +896,5 @@
 2026-12-14T02:24:26.625Z no bonsai/USDX pool yet
 2026-12-14T02:25:16.197Z BONSAI $0.0000007179 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7895
 2026-12-14T02:25:16.197Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
+2026-12-14T02:26:23.872Z BONSAI $0.0000007174 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7889
+2026-12-14T02:26:23.872Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
