@@ -1,5 +1,3 @@
-2026-12-15T23:44:46.694Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
-2026-12-15T23:44:47.263Z BONSAI $0.0000006756 (thin AMM pool (1.28 XRP)) · XRP $0.7429
 2026-12-15T23:44:47.263Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP); minting at the live market price anyway.
 2026-12-15T23:44:56.119Z bonsai/USDX pool holds only $0.0443: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
 2026-12-15T23:44:56.470Z DEX quotes skipped: receiver has 21.40 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
@@ -854,7 +852,7 @@
 2026-12-16T05:53:49.611Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-16T05:54:56.175Z BONSAI $0.0000006743 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.7416
 2026-12-16T05:54:56.175Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
---- run 49727735312 2026-12-16T06:14:25Z ---
+--- run 49727735312 2026-12-16T06:14:56Z ---
 2026-12-16T05:56:36.794Z LIVE mode: transactions will be submitted
 2026-12-16T05:56:36.795Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-16T05:56:37.709Z BONSAI $0.0000006734 (thin AMM pool (1.28 XRP)) · XRP $0.7406
@@ -898,3 +896,5 @@
 2026-12-16T06:13:24.713Z cycle error: no BONSAI/XRP market found
 2026-12-16T06:13:33.044Z BONSAI $0.0000006736 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7408
 2026-12-16T06:13:33.044Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
+2026-12-16T06:14:33.082Z BONSAI $0.0000006738 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7410
+2026-12-16T06:14:33.082Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
