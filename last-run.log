@@ -1,5 +1,3 @@
-2026-12-16T00:24:27.395Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
---- run 49680060826 2026-12-16T00:46:35Z ---
 2026-12-16T00:26:11.849Z LIVE mode: transactions will be submitted
 2026-12-16T00:26:11.850Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-16T00:26:12.483Z BONSAI $0.0000006734 (thin AMM pool (1.28 XRP)) · XRP $0.7406
@@ -859,7 +857,7 @@
 2026-12-16T06:35:10.979Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-16T06:36:19.189Z BONSAI $0.0000006702 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.7370
 2026-12-16T06:36:19.189Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
---- run 49733526799 2026-12-16T06:53:42Z ---
+--- run 49733526799 2026-12-16T06:54:13Z ---
 2026-12-16T06:38:06.084Z LIVE mode: transactions will be submitted
 2026-12-16T06:38:06.085Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-16T06:38:06.998Z BONSAI $0.0000006715 (thin AMM pool (1.28 XRP)) · XRP $0.7385
@@ -898,3 +896,5 @@
 2026-12-16T06:52:55.388Z BONSAI $0.0000006708 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7377
 2026-12-16T06:52:55.388Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-16T06:53:30.468Z bonsai/USDX pool holds only $0.0442: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
+2026-12-16T06:54:02.715Z BONSAI $0.0000006711 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7380
+2026-12-16T06:54:02.715Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
