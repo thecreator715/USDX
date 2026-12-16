@@ -1,5 +1,3 @@
-2026-12-16T02:40:10.806Z bonsai/USDX pool holds only $0.0444: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
-2026-12-16T02:40:35.559Z BONSAI $0.0000006773 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7449
 2026-12-16T02:40:35.559Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-16T02:40:40.407Z DEX quotes skipped: receiver has 21.40 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
 2026-12-16T02:41:38.333Z BONSAI $0.0000006764 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7439
@@ -888,7 +886,7 @@
 2026-12-16T09:00:15.816Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
 2026-12-16T09:01:22.018Z BONSAI $0.0000006728 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.7399
 2026-12-16T09:01:22.018Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
---- run 49755921660 2026-12-16T09:05:07Z ---
+--- run 49755921660 2026-12-16T09:05:39Z ---
 2026-12-16T09:03:02.414Z LIVE mode: transactions will be submitted
 2026-12-16T09:03:02.415Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-16T09:03:03.248Z BONSAI $0.0000006728 (thin AMM pool (1.28 XRP)) · XRP $0.7399
@@ -898,3 +896,5 @@
 2026-12-16T09:03:49.069Z cycle error: no BONSAI/XRP market found
 2026-12-16T09:04:05.224Z BONSAI $0.0000006722 (thin AMM pool (1.28 XRP) (median of 7)) · XRP $0.7392
 2026-12-16T09:04:05.224Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 7); minting at the live market price anyway.
+2026-12-16T09:05:12.484Z BONSAI $0.0000006716 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.7386
+2026-12-16T09:05:12.484Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
