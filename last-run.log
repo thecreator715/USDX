@@ -1,5 +1,3 @@
-2026-12-16T06:51:54.857Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
-2026-12-16T06:52:55.388Z BONSAI $0.0000006708 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7377
 2026-12-16T06:52:55.388Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-16T06:53:30.468Z bonsai/USDX pool holds only $0.0442: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
 2026-12-16T06:54:02.715Z BONSAI $0.0000006711 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7380
@@ -879,7 +877,7 @@
 2026-12-16T13:09:36.929Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-16T13:10:37.892Z BONSAI $0.0000006663 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7328
 2026-12-16T13:10:37.892Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
---- run 49800718962 2026-12-16T13:18:11Z ---
+--- run 49800718962 2026-12-16T13:18:43Z ---
 2026-12-16T13:11:57.267Z LIVE mode: transactions will be submitted
 2026-12-16T13:11:57.268Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-16T13:11:58.307Z BONSAI $0.0000006659 (thin AMM pool (1.28 XRP)) · XRP $0.7323
@@ -898,3 +896,5 @@
 2026-12-16T13:17:17.636Z cycle error: no BONSAI/XRP market found
 2026-12-16T13:17:25.675Z BONSAI $0.0000006660 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.7325
 2026-12-16T13:17:25.675Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
+2026-12-16T13:18:31.903Z BONSAI $0.0000006669 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.7334
+2026-12-16T13:18:31.903Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
