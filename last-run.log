@@ -1,5 +1,3 @@
-2026-12-17T04:40:47.822Z LIVE mode: transactions will be submitted
-2026-12-17T04:40:47.824Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-17T04:40:48.401Z BONSAI $0.0000006767 (thin AMM pool (1.28 XRP)) · XRP $0.7442
 2026-12-17T04:40:48.402Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP); minting at the live market price anyway.
 2026-12-17T04:40:55.797Z bonsai/USDX pool holds only $0.0444: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
@@ -865,7 +863,7 @@
 2026-12-17T10:50:14.167Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-17T10:51:14.220Z BONSAI $0.0000006918 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7608
 2026-12-17T10:51:14.221Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
---- run 50032317623 2026-12-17T11:05:54Z ---
+--- run 50032317623 2026-12-17T11:06:25Z ---
 2026-12-17T10:52:54.469Z LIVE mode: transactions will be submitted
 2026-12-17T10:52:54.471Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-17T10:52:55.387Z BONSAI $0.0000006931 (thin AMM pool (1.28 XRP)) · XRP $0.7622
@@ -898,3 +896,5 @@
 2026-12-17T11:04:44.952Z cycle error: no BONSAI/XRP market found
 2026-12-17T11:04:52.999Z BONSAI $0.0000006943 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.7636
 2026-12-17T11:04:52.999Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
+2026-12-17T11:05:55.085Z BONSAI $0.0000006944 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.7637
+2026-12-17T11:05:55.085Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 10); minting at the live market price anyway.
