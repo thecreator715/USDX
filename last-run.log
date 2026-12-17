@@ -1,5 +1,3 @@
-2026-12-17T11:03:46.707Z BONSAI $0.0000006943 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7635
-2026-12-17T11:03:46.707Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-17T11:03:48.346Z DEX quotes skipped: receiver has 21.40 XRP, needs 21.40 XRP to hold another offer. Add XRP to the receiver.
 2026-12-17T11:04:44.952Z cycle error: no BONSAI/XRP market found
 2026-12-17T11:04:52.999Z BONSAI $0.0000006943 (thin AMM pool (1.28 XRP) (median of 10)) · XRP $0.7636
@@ -880,7 +878,7 @@
 2026-12-17T17:24:18.909Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-17T17:25:20.555Z BONSAI $0.0000007049 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7752
 2026-12-17T17:25:20.555Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
---- run 50109379991 2026-12-17T17:32:45Z ---
+--- run 50109379991 2026-12-17T17:33:17Z ---
 2026-12-17T17:26:59.997Z LIVE mode: transactions will be submitted
 2026-12-17T17:26:59.999Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-17T17:27:00.847Z BONSAI $0.0000007060 (thin AMM pool (1.28 XRP)) · XRP $0.7764
@@ -898,3 +896,5 @@
 2026-12-17T17:32:13.868Z BONSAI $0.0000007059 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7763
 2026-12-17T17:32:13.868Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-17T17:32:18.800Z bonsai/USDX pool holds only $0.0452: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
+2026-12-17T17:33:16.713Z BONSAI $0.0000007067 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7772
+2026-12-17T17:33:16.713Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
