@@ -1,4 +1,3 @@
-2026-12-22T06:22:33.440Z BONSAI $0.0000006762 (thin AMM pool (1.28 XRP) (median of 8)) · XRP $0.7436
 2026-12-22T06:22:33.440Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 8); minting at the live market price anyway.
 2026-12-22T06:23:39.452Z BONSAI $0.0000006762 (thin AMM pool (1.28 XRP) (median of 9)) · XRP $0.7436
 2026-12-22T06:23:39.452Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 9); minting at the live market price anyway.
@@ -860,7 +859,7 @@
 2026-12-22T12:33:05.375Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-22T12:34:10.523Z BONSAI $0.0000006771 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7446
 2026-12-22T12:34:10.523Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
---- run 51054716837 2026-12-22T12:50:22Z ---
+--- run 51054716837 2026-12-22T12:50:53Z ---
 2026-12-22T12:35:14.600Z LIVE mode: transactions will be submitted
 2026-12-22T12:35:14.601Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-22T12:35:15.610Z BONSAI $0.0000006771 (thin AMM pool (1.28 XRP)) · XRP $0.7446
@@ -898,3 +897,4 @@
 2026-12-22T12:49:14.503Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-22T12:50:15.206Z BONSAI $0.0000006743 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7415
 2026-12-22T12:50:15.206Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
+2026-12-22T12:50:27.682Z bonsai/USDX pool holds only $0.0443: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
