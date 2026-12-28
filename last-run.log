@@ -1,4 +1,3 @@
-    request: { command: 'server_info', id: 0 },
     status: 'error',
     type: 'response'
   }
@@ -883,7 +882,7 @@ RippledError: rate limit: units quota (2000 per 10s) exhausted, retry in ~7485ms
 2026-12-28T20:16:41.974Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-28T20:17:48.804Z BONSAI $0.0000006952 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7642
 2026-12-28T20:17:48.804Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
---- run 52373866342 2026-12-28T20:23:31Z ---
+--- run 52373866342 2026-12-28T20:24:03Z ---
 2026-12-28T20:18:50.486Z LIVE mode: transactions will be submitted
 2026-12-28T20:18:50.488Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-28T20:18:51.617Z BONSAI $0.0000006954 (thin AMM pool (1.28 XRP)) · XRP $0.7644
@@ -898,3 +897,4 @@ RippledError: rate limit: units quota (2000 per 10s) exhausted, retry in ~7485ms
 2026-12-28T20:22:01.853Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
 2026-12-28T20:23:10.017Z BONSAI $0.0000006966 (thin AMM pool (1.28 XRP) (median of 11)) · XRP $0.7657
 2026-12-28T20:23:10.017Z note: the BONSAI price comes from a thin AMM pool (1.28 XRP) (median of 11); minting at the live market price anyway.
+2026-12-28T20:24:01.486Z bonsai/USDX pool holds only $0.0450: too small to defend, its price is meaningless and the keeper will not touch it. Re-seed it with BONSAI and USDX together.
