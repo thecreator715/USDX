@@ -1,9 +1,3 @@
-2026-12-30T05:01:37.516Z no bonsai/USDX pool yet
-2026-12-30T05:01:45.567Z no bonsai/USDX pool yet
-2026-12-30T05:01:53.662Z no bonsai/USDX pool yet
-2026-12-30T05:02:01.723Z no bonsai/USDX pool yet
-2026-12-30T05:02:09.844Z no bonsai/USDX pool yet
-2026-12-30T05:02:17.906Z no bonsai/USDX pool yet
 2026-12-30T05:02:25.958Z BONSAI $0.0000000360 (thin AMM pool (0.06 XRP) (median of 11)) · XRP $0.7495
 2026-12-30T05:02:25.959Z note: the BONSAI price comes from a thin AMM pool (0.06 XRP) (median of 11); minting at the live market price anyway.
 2026-12-30T05:02:29.034Z no bonsai/USDX pool yet
@@ -805,7 +799,7 @@ RippledError: rate limit: units quota (2000 per 10s) exhausted, retry in ~18161m
 2026-12-30T06:31:01.944Z no bonsai/USDX pool yet
 2026-12-30T06:31:10.203Z no bonsai/USDX pool yet
 2026-12-30T06:31:18.458Z no bonsai/USDX pool yet
---- run 52692585333 2026-12-30T06:42:04Z ---
+--- run 52692585333 2026-12-30T06:42:35Z ---
 2026-12-30T06:32:07.039Z LIVE mode: transactions will be submitted
 2026-12-30T06:32:07.040Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-30T06:32:07.729Z BONSAI $0.0000000363 (thin AMM pool (0.06 XRP)) · XRP $0.7568
@@ -898,3 +892,9 @@ RippledError: rate limit: units quota (2000 per 10s) exhausted, retry in ~18161m
 2026-12-30T06:41:45.658Z no bonsai/USDX pool yet
 2026-12-30T06:41:53.910Z no bonsai/USDX pool yet
 2026-12-30T06:42:02.154Z no bonsai/USDX pool yet
+2026-12-30T06:42:10.337Z BONSAI $0.0000000362 (thin AMM pool (0.06 XRP) (median of 11)) · XRP $0.7531
+2026-12-30T06:42:10.337Z note: the BONSAI price comes from a thin AMM pool (0.06 XRP) (median of 11); minting at the live market price anyway.
+2026-12-30T06:42:13.110Z no bonsai/USDX pool yet
+2026-12-30T06:42:13.219Z DEX quotes skipped: receiver has 20.27 XRP, needs 20.60 XRP to hold another offer. Add XRP to the receiver.
+2026-12-30T06:42:21.478Z no bonsai/USDX pool yet
+2026-12-30T06:42:29.711Z no bonsai/USDX pool yet
