@@ -1,8 +1,3 @@
-2026-12-29T23:37:09.145Z no bonsai/USDX pool yet
-2026-12-29T23:37:09.154Z DEX quotes skipped: receiver has 20.27 XRP, needs 20.60 XRP to hold another offer. Add XRP to the receiver.
-2026-12-29T23:37:17.204Z no bonsai/USDX pool yet
-2026-12-29T23:37:25.251Z no bonsai/USDX pool yet
-2026-12-29T23:37:33.297Z no bonsai/USDX pool yet
 2026-12-29T23:37:41.425Z no bonsai/USDX pool yet
 2026-12-29T23:37:49.467Z no bonsai/USDX pool yet
 2026-12-29T23:37:57.514Z no bonsai/USDX pool yet
@@ -756,7 +751,7 @@ RippledError: rate limit: units quota (2000 per 10s) exhausted, retry in ~15753m
 2026-12-30T00:59:12.896Z BONSAI $0.0000000360 (thin AMM pool (0.06 XRP) (median of 11)) · XRP $0.7503
 2026-12-30T00:59:12.896Z note: the BONSAI price comes from a thin AMM pool (0.06 XRP) (median of 11); minting at the live market price anyway.
 2026-12-30T00:59:17.552Z no bonsai/USDX pool yet
---- run 52647627128 2026-12-30T01:15:16Z ---
+--- run 52647627128 2026-12-30T01:15:48Z ---
 2026-12-30T01:00:01.888Z LIVE mode: transactions will be submitted
 2026-12-30T01:00:01.889Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-30T01:00:02.762Z BONSAI $0.0000000360 (thin AMM pool (0.06 XRP)) · XRP $0.7507
@@ -898,3 +893,8 @@ RippledError: rate limit: units quota (2000 per 10s) exhausted, retry in ~15753m
 2026-12-30T01:14:59.812Z no bonsai/USDX pool yet
 2026-12-30T01:15:08.027Z no bonsai/USDX pool yet
 2026-12-30T01:15:16.295Z no bonsai/USDX pool yet
+2026-12-30T01:15:25.078Z no bonsai/USDX pool yet
+2026-12-30T01:15:33.243Z BONSAI $0.0000000359 (thin AMM pool (0.06 XRP) (median of 11)) · XRP $0.7488
+2026-12-30T01:15:33.243Z note: the BONSAI price comes from a thin AMM pool (0.06 XRP) (median of 11); minting at the live market price anyway.
+2026-12-30T01:15:34.630Z no bonsai/USDX pool yet
+2026-12-30T01:15:42.850Z no bonsai/USDX pool yet
