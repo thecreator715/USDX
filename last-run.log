@@ -1,10 +1,3 @@
-2026-12-30T13:41:44.581Z note: the BONSAI price comes from a thin AMM pool (0.06 XRP) (median of 11); minting at the live market price anyway.
-2026-12-30T13:41:45.992Z no bonsai/USDX pool yet
-2026-12-30T13:41:54.218Z no bonsai/USDX pool yet
-2026-12-30T13:42:02.438Z no bonsai/USDX pool yet
-2026-12-30T13:42:10.679Z no bonsai/USDX pool yet
-2026-12-30T13:42:18.895Z no bonsai/USDX pool yet
-2026-12-30T13:42:27.120Z no bonsai/USDX pool yet
 2026-12-30T13:42:35.381Z no bonsai/USDX pool yet
 2026-12-30T13:42:43.670Z no bonsai/USDX pool yet
 2026-12-30T13:42:51.836Z BONSAI $0.0000000362 (thin AMM pool (0.06 XRP) (median of 11)) · XRP $0.7539
@@ -796,7 +789,7 @@ RippledError: rate limit: units quota (2000 per 10s) exhausted, retry in ~15656m
 2026-12-30T15:09:55.236Z no bonsai/USDX pool yet
 2026-12-30T15:10:03.368Z no bonsai/USDX pool yet
 2026-12-30T15:10:11.466Z no bonsai/USDX pool yet
---- run 52776246572 2026-12-30T15:21:57Z ---
+--- run 52776246572 2026-12-30T15:22:28Z ---
 2026-12-30T15:10:57.188Z LIVE mode: transactions will be submitted
 2026-12-30T15:10:57.189Z receiver rphatRpwXcPAo7CVm46dC78JAQ6kLMqb2M · issuer key loaded, deposits will be processed · defending pools bonsai · DEX quotes in bonsai
 2026-12-30T15:10:57.801Z BONSAI $0.0000000363 (thin AMM pool (0.06 XRP)) · XRP $0.7554
@@ -898,3 +891,10 @@ RippledError: rate limit: units quota (2000 per 10s) exhausted, retry in ~15656m
 2026-12-30T15:21:36.217Z no bonsai/USDX pool yet
 2026-12-30T15:21:44.517Z no bonsai/USDX pool yet
 2026-12-30T15:21:52.760Z no bonsai/USDX pool yet
+2026-12-30T15:22:00.979Z no bonsai/USDX pool yet
+2026-12-30T15:22:09.141Z BONSAI $0.0000000362 (thin AMM pool (0.06 XRP) (median of 11)) · XRP $0.7531
+2026-12-30T15:22:09.141Z note: the BONSAI price comes from a thin AMM pool (0.06 XRP) (median of 11); minting at the live market price anyway.
+2026-12-30T15:22:10.790Z no bonsai/USDX pool yet
+2026-12-30T15:22:10.924Z DEX quotes skipped: receiver has 20.27 XRP, needs 20.60 XRP to hold another offer. Add XRP to the receiver.
+2026-12-30T15:22:19.160Z no bonsai/USDX pool yet
+2026-12-30T15:22:27.413Z no bonsai/USDX pool yet
